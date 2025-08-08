@@ -1,5 +1,3 @@
-## Mod-Loading Arguments
-
 #### `--save-location`, `-s`
 - default-value: ?
 - required: False
